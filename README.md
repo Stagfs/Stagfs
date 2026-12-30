@@ -1,10 +1,5 @@
-Let him in?
+<img width="2868" height="2371" alt="Untitled58_20261230155550" src="https://github.com/user-attachments/assets/33aabed1-fff3-47a1-a054-0970d2f13670" />
 
-  <code style="color : green">yes</code>.    <code style="color : red">no</code>
-<img width="736" height="414" alt="19131502678803932eaaccdbf91f2cd6 (1)" src="https://github.com/user-attachments/assets/61e629a8-3b98-45cb-94e9-a97239920fe3" />
-
-<!--
-**Stagfs/Stagfs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
